@@ -12,8 +12,8 @@
 		"replace-in-file": "^8.4.0"
 	},
 	"name": "patterns-bakery",
-	"version": "2.0.0",
-	"description": "Patterns Bakery is a charming block-based WordPress theme tailored for bakeries, caf\u00e9s, pastry shops, and culinary enthusiasts.",
+	"version": "2.0.1",
+	"description": "Patterns Bakery is a charming block-based WordPress theme tailored for bakeries, cafés, pastry shops, and culinary enthusiasts.",
 	"author": "codersantosh",
 	"license": "GPL-2.0-or-later",
 	"main": "build/index.js",
